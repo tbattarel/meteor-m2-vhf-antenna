@@ -1,0 +1,25 @@
+{
+    "parameters": [
+        {
+            "expr": "534",
+            "name": "L_brin",
+            "value": "534"
+        },
+        {
+            "expr": "2",
+            "name": "R_fil",
+            "value": "2"
+        },
+        {
+            "expr": "120",
+            "name": "Angle_V",
+            "value": "120"
+        },
+        {
+            "expr": "10",
+            "name": "Gap",
+            "value": "10"
+        }
+    ],
+    "version": 1
+}

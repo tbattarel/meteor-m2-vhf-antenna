@@ -1,0 +1,29 @@
+{
+   "execution": {
+      "classname": "SMAPowerByEmagHPCFrame",
+      "libname": "SMAPowerByEmagUI"
+   },
+   "inputVariables": [
+      {
+         "name": "L_brin",
+         "type": "float",
+         "value": 534.0
+      },
+      {
+         "name": "R_fil",
+         "type": "float",
+         "value": 2.0
+      },
+      {
+         "name": "Angle_V",
+         "type": "float",
+         "value": 120.0
+      },
+      {
+         "name": "Gap",
+         "type": "float",
+         "value": 10.0
+      }
+   ],
+   "outputVariables": []
+}

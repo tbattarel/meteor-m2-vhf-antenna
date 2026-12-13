@@ -1,0 +1,27 @@
+CM ------------------------------------------
+CM Projet AST N7 - V-Dipole 137.5 MHz
+CM Simulation pour reception Meteor-M
+CM ------------------------------------------
+CE
+SY freq=137.5             ' Variable : Frequence
+SY len=0.534              ' Variable : Longueur brin (ajustee)
+SY angle=60               ' Variable : Demi-angle (120/2)
+SY radius=0.002           ' Variable : Rayon du fil (2mm)
+'
+' Definition de la Geometrie (Geometry Wire)
+' GW Tag Segments X1 Y1 Z1 X2 Y2 Z2 Radius
+GW  1  15  0  0  0   len*sin(angle)  len*cos(angle)  0  radius
+GW  2  15  0  0  0  -len*sin(angle)  len*cos(angle)  0  radius
+'
+GE  0
+'
+' Definition de la Source (Excitation)
+' On place la source sur le segment 1 du fil 1 (au centre)
+' EX Type Tag Seg  ...  Real Imag
+EX  0    1   1    00    1    0
+'
+' Definition de la Frequence (Frequency)
+FR  0  1  0  0  freq  0
+'
+' Fin du fichier
+EN

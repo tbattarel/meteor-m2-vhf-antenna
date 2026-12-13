@@ -1,0 +1,18 @@
+# CST Studio Suite generated caches, meshes & simulation results
+cst/antennes/ModelCache/
+cst/antennes/Result/
+cst/antennes/Temp/
+*.dib
+*.mch
+*.mif
+*.sdb
+*.parmap
+
+# MATLAB temporary files
+*.asv
+*.mex*
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
