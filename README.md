@@ -30,6 +30,7 @@ meteor-m2-vhf-antenna/
 ├── cst/
 │   ├── antennes.cst        # CST Studio Suite 2025 project file
 │   └── antennes/Model/     # Parametric 3D model definition (caches/results excluded)
+├── LICENSE
 └── .gitignore
 ```
 
@@ -40,3 +41,7 @@ meteor-m2-vhf-antenna/
 - **CST Studio Suite**: open `cst/antennes.cst` and run the *Time Domain* solver to regenerate mesh and $S_{11}$ results.
 
 **Author:** Tao Battarel
+
+## License
+
+This project is licensed under the [MIT](LICENSE) License.
